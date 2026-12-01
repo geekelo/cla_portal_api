@@ -6,6 +6,7 @@ module ClaDashboardAttendanceStatsHelper
     attendance_percentage = total_classes.zero? ? 0 : (total_present.to_f / total_classes * 100).round(2)
     attendance_points = (((attendance_percentage * 30) / 100) / 3.0).round * 3
 
+    
     {
       user_id:,
       total_classes:,
